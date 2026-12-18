@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#F1F5FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="field">#F2F5FA</color>
+    <color name="line">#DBE4EF</color>
+    <color name="text_main">#162843</color>
+    <color name="text_muted">#4F617A</color>
+    <color name="accent">#214FB4</color>
+    <color name="accent_soft">#EAF0FF</color>
+    <color name="success">#136248</color>
+    <color name="success_soft">#DFF4EA</color>
+    <color name="error">#9B273A</color>
+    <color name="error_soft">#FFF0F2</color>
+    <color name="badge_idle">#E9EDF3</color>
+    <color name="disabled_fill">#EFF2F7</color>
+    <color name="disabled_text">#6A7890</color>
+    <color name="ripple">#29214FB4</color>
+    <color name="ripple_light">#40FFFFFF</color>
+</resources>

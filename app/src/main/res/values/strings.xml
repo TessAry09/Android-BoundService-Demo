@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">服务计算与状态监控</string>
+    <string name="service_management">服务管理</string>
+    <string name="state_idle">未绑定</string>
+    <string name="state_binding">正在绑定</string>
+    <string name="state_connected">已绑定</string>
+    <string name="state_interrupted">连接中断</string>
+    <string name="bind_service">绑定服务</string>
+    <string name="unbind_service">取消绑定</string>
+    <string name="math_title">数学运算</string>
+    <string name="left_operand">第一个操作数</string>
+    <string name="right_operand">第二个操作数</string>
+    <string name="symbol_add">+</string>
+    <string name="symbol_subtract">−</string>
+    <string name="symbol_multiply">×</string>
+    <string name="symbol_divide">÷</string>
+    <string name="operation_add">加法</string>
+    <string name="operation_subtract">减法</string>
+    <string name="operation_multiply">乘法</string>
+    <string name="operation_divide">除法</string>
+    <string name="random_values">随机生成</string>
+    <string name="clear_inputs">清空</string>
+    <string name="calculate">执行计算</string>
+    <string name="result_label">运算结果</string>
+    <string name="result_empty">等待计算</string>
+    <string name="error_label">操作提示</string>
+    <string name="error_unbound">请先绑定服务</string>
+    <string name="error_binding">服务正在连接，请稍后计算</string>
+    <string name="error_bind">无法绑定服务，请重试</string>
+    <string name="error_disconnected">服务连接已断开，请重新绑定</string>
+    <string name="error_empty">请输入两个操作数</string>
+    <string name="error_number">请输入有效数字，例如 -15 或 12.5</string>
+    <string name="error_zero">除数不能为 0</string>
+    <string name="monitor_title">服务状态监控</string>
+    <string name="elapsed_label">实例运行时长</string>
+    <string name="count_label">成功运算次数</string>
+    <string name="last_label">最近一次成功运算</string>
+    <string name="elapsed_format">%1$02d:%2$02d:%3$02d</string>
+    <string name="count_format">%1$d 次</string>
+    <string name="last_empty">暂无记录</string>
+    <string name="unavailable_value">—</string>
+    <string name="service_unavailable">服务未连接，监控暂停</string>
+</resources>
